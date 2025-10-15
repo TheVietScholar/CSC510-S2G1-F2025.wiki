@@ -12,7 +12,6 @@
 | Github Badges | Tiehang | #008 | ⏳ In Progress | Added badges to README |
 | License.md | Tiehang | #009 | ⏳ In Progress | License added |
 | INSTALL.md | Tiehang | #010 | ⏳ In Progress| Setup instructions complete |
-| Exam (Thursday) | Robert | — | ⏳ Pending | Focus on exam first |
 | Inventory (Find Alcohol) | Robert | #011 | ⏳ In Progress | Ask LLM for list, add details |
 | Price / Image / Quantity | Robert | #012 | ⏳ In Progress | Collect data for inventory |
 | Unit Testing (Post Exam) | Robert | #013 | 🔜 Upcoming | Start after exam |
